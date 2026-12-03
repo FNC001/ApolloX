@@ -1,0 +1,6 @@
+"""Compatibility entrypoint; the documented CLI is sample_feather_pkl.py."""
+from pathlib import Path
+import runpy
+
+if __name__ == '__main__':
+    runpy.run_path(str(Path(__file__).with_suffix('.py')), run_name='__main__')
